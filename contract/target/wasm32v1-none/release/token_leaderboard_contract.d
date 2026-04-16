@@ -1,0 +1,1 @@
+/Users/jorgesoares/Desktop/stellar/stellar-token-leaderboard/contract/target/wasm32v1-none/release/token_leaderboard_contract.wasm: /Users/jorgesoares/Desktop/stellar/stellar-token-leaderboard/contract/src/lib.rs

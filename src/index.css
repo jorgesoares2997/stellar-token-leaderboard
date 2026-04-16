@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(160deg, #0b1025 0%, #1d0f3a 45%, #0e1422 100%);
+  color: #e6ecff;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(980px, 92vw);
+  margin: 0 auto;
+  padding: 28px 0 52px;
+  display: grid;
+  gap: 18px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 18px;
+  backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+  margin: 10px 0 8px;
+  font-size: clamp(1.5rem, 4vw, 2.35rem);
+}
+
+.sub {
+  color: #c6d2ff;
+  margin-bottom: 10px;
+}
+
+.badge {
+  display: inline-block;
+  border: 1px solid rgba(144, 124, 255, 0.5);
+  color: #d7cbff;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+}
+
+.option {
+  margin-top: 14px;
+  display: grid;
+  gap: 8px;
+}
+
+.label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #d5dcff;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 12, 25, 0.2);
+  color: #e6ecff;
+  outline: none;
+}
+
+.input:focus {
+  border-color: rgba(92, 225, 255, 0.7);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 10px;
+  text-align: left;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: #05101f;
+  background: linear-gradient(90deg, #77e6ff, #44c4ff);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+}
+
+.break {
+  word-break: break-all;
+}
+
+.error {
+  color: #ff9ba7;
+  font-size: 13px;
+}
